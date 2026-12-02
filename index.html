@@ -322,7 +322,7 @@
               const volume = dataArray.reduce((a, b) => a + b) / dataArray.length;
       
               // Threshold to detect a "blow"
-              if (volume > 60) {
+              if (volume > 30) {
                 blowOutCandles();
               }
       
